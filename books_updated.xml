@@ -1,0 +1,10 @@
+<Library>
+  <book>
+    <title>Go in Action</title>
+    <year>2017</year>
+  </book>
+  <book>
+    <title>Introducing Go</title>
+    <year>2016</year>
+  </book>
+</Library>
